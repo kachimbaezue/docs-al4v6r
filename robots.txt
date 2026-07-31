@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-gachdh.privatetalks.online/sitemap.xml
